@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Personal Portfolio</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="index.css" />
+  </head>
+  <body>
+    <!-- Navbar section -->
+    <nav
+      class="relative flex justify-between items-center py-4 px-8 bg-purple-900 text-gray-100"
+    >
+      <h1 class="font-bold text-3xl p-3">DF</h1>
+
+      <ul class="gap-8 hidden xl:flex">
+        <li>Home</li>
+        <li>Projects</li>
+        <li>Skills</li>
+      </ul>
+
+      <ul class="hidden xl:flex gap-8">
+        <li>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-facebook-icon lucide-facebook"
+          >
+            <path
+              d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+            />
+          </svg>
+        </li>
+        <li>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-twitter-icon lucide-twitter"
+          >
+            <path
+              d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"
+            />
+          </svg>
+        </li>
+        <li>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-instagram-icon lucide-instagram"
+          >
+            <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+            <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+            <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+          </svg>
+        </li>
+      </ul>
+
+      <div class="xl:hidden flex" id="mobile-menu">
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-menu-icon lucide-menu"
+        >
+          <path d="M4 5h16" />
+          <path d="M4 12h16" />
+          <path d="M4 19h16" />
+        </svg>
+      </div>
+
+      <div
+        class="absolute hidden xl:hidden top-5 right-5 z-30"
+        id="mobile-menu-close"
+      >
+        <svg
+          xmlns="http://www.w3.org/2000/svg"
+          width="24"
+          height="24"
+          viewBox="0 0 24 24"
+          fill="none"
+          stroke="currentColor"
+          stroke-width="2"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          class="lucide lucide-x-icon lucide-x"
+        >
+          <path d="M18 6 6 18" />
+          <path d="m6 6 12 12" />
+        </svg>
+      </div>
+
+      <div
+        class="absolute hidden xl:hidden flex-col justify-between w-[70%] h-screen pl-5 pt-5 pb-10 bg-purple-300 right-0 top-5 z-20"
+        id="mobile-menu-dropdown"
+      >
+        <ul class="gap-4 flex flex-col">
+          <li class="px-4 py-3 hover:bg-gray-950">Home</li>
+          <li class="px-4 py-3 hover:bg-gray-950">Projects</li>
+          <li class="px-4 py-3 hover:bg-gray-950">Skills</li>
+        </ul>
+
+        <ul class="flex gap-8">
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-facebook-icon lucide-facebook"
+            >
+              <path
+                d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"
+              />
+            </svg>
+          </li>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-twitter-icon lucide-twitter"
+            >
+              <path
+                d="M22 4s-.7 2.1-2 3.4c1.6 10-9.4 17.3-18 11.6 2.2.1 4.4-.6 6-2C3 15.5.5 9.6 3 5c2.2 2.6 5.6 4.1 9 4-.9-4.2 4-6.6 7-3.8 1.1 0 3-1.2 3-1.2z"
+              />
+            </svg>
+          </li>
+          <li>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="24"
+              height="24"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-instagram-icon lucide-instagram"
+            >
+              <rect width="20" height="20" x="2" y="2" rx="5" ry="5" />
+              <path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" />
+              <line x1="17.5" x2="17.51" y1="6.5" y2="6.5" />
+            </svg>
+          </li>
+        </ul>
+      </div>
+    </nav>
+    <!-- Hero section -->
+    <section
+      class="flex w-full h-[80vh] justify-center items-center md:px-30 xl:px-60 md:pt-0 pt-40"
+    >
+      <div
+        class="flex items-center flex-col-reverse justify-between gap-10 md:flex-row md:px-7"
+      >
+        <div class="w-full md:w-[50%] flex flex-col gap-10">
+          <h2 class="font-bold text-2xl">Software Engineering Student</h2>
+          <p class="text-gray-600 leading-7">
+            Lorem ipsum dolor sit amet consectetur adipisicing elit. Earum
+            dolore dignissimos ad iste vero repudiandae ea quaerat, explicabo
+            aspernatur minima omnis id nihil deserunt facere odit beatae
+            laudantium nemo impedit, aut temporibus deleniti delectus alias sed
+            eligendi! Aspernatur aliquam laboriosam facilis, vitae, voluptas id
+            ad quidem reprehenderit consectetur numquam vel.
+          </p>
+          <div class="flex gap-5">
+            <button
+              class="px-2 py-2 flex items-center rounded-md cursor-pointer bg-purple-500 hover:bg-purple-900 text-gray-200"
+            >
+              <span class="mr-4">Reach out</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="18"
+                height="18"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-square-arrow-out-up-right-icon lucide-square-arrow-out-up-right"
+              >
+                <path
+                  d="M21 13v6a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h6"
+                />
+                <path d="m21 3-9 9" />
+                <path d="M15 3h6v6" />
+              </svg>
+            </button>
+            <button
+              class="px-2 py-2 flex items-center rounded-md cursor-pointer bg-purple-200 hover:bg-purple-300 text-gray-900"
+            >
+              <span class="mr-2">View my work</span>
+              <svg
+                xmlns="http://www.w3.org/2000/svg"
+                width="24"
+                height="24"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="2"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+                class="lucide lucide-chevron-right-icon lucide-chevron-right"
+              >
+                <path d="m9 18 6-6-6-6" />
+              </svg>
+            </button>
+          </div>
+        </div>
+        <div class="flex md:justify-end rounded-2xl overflow-hidden">
+          <img src="./20180812_172023.jpg" width="300px" height="100px" />
+        </div>
+      </div>
+    </section>
+    <!-- Skills section -->
+    <section
+      class="flex flex-col w-full justify-center items-center md:px-30 xl:px-60 md:pt-10 pt-20 md:pb-40"
+    >
+      <div>
+        <h2 class="text-2xl font-bold">Skills</h2>
+      </div>
+      <div class="grid grid-cols-3 gap-4 w-full mt-10">
+        <div
+          class="w-full flex flex-col gap-3 shadow-md hover:shadow-lg border border-gray-200 rounded-xl items-center py-3"
+        >
+          <div>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="36"
+              height="36"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-atom-icon lucide-atom"
+            >
+              <circle cx="12" cy="12" r="1" />
+              <path
+                d="M20.2 20.2c2.04-2.03.02-7.36-4.5-11.9-4.54-4.52-9.87-6.54-11.9-4.5-2.04 2.03-.02 7.36 4.5 11.9 4.54 4.52 9.87 6.54 11.9 4.5Z"
+              />
+              <path
+                d="M15.7 15.7c4.52-4.54 6.54-9.87 4.5-11.9-2.03-2.04-7.36-.02-11.9 4.5-4.52 4.54-6.54 9.87-4.5 11.9 2.03 2.04 7.36.02 11.9-4.5Z"
+              />
+            </svg>
+          </div>
+          <div><span class="uppercase text-xl font-normal">html</span></div>
+        </div>
+        <div
+          class="w-full flex flex-col gap-3 shadow-md hover:shadow-lg border border-gray-200 rounded-xl items-center py-3"
+        >
+          <div>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="40"
+              height="40"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-bitcoin-icon lucide-bitcoin"
+            >
+              <path
+                d="M11.767 19.089c4.924.868 6.14-6.025 1.216-6.894m-1.216 6.894L5.86 18.047m5.908 1.042-.347 1.97m1.563-8.864c4.924.869 6.14-6.025 1.215-6.893m-1.215 6.893-3.94-.694m5.155-6.2L8.29 4.26m5.908 1.042.348-1.97M7.48 20.364l3.126-17.727"
+              />
+            </svg>
+          </div>
+          <div><span class="uppercase text-xl font-normal">css</span></div>
+        </div>
+        <div
+          class="w-full flex flex-col gap-3 shadow-md hover:shadow-lg border border-gray-200 rounded-xl items-center py-3"
+        >
+          <div>
+            <svg
+              xmlns="http://www.w3.org/2000/svg"
+              width="32"
+              height="32"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              class="lucide lucide-braces-icon lucide-braces"
+            >
+              <path
+                d="M8 3H7a2 2 0 0 0-2 2v5a2 2 0 0 1-2 2 2 2 0 0 1 2 2v5c0 1.1.9 2 2 2h1"
+              />
+              <path
+                d="M16 21h1a2 2 0 0 0 2-2v-5c0-1.1.9-2 2-2a2 2 0 0 1-2-2V5a2 2 0 0 0-2-2h-1"
+              />
+            </svg>
+          </div>
+          <div>
+            <span class="uppercase text-xl font-normal">javascript</span>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Projects section -->
+    <section
+      class="flex flex-col w-full justify-center items-center md:px-30 xl:px-60 md:pt-10 pt-20 md:pb-40"
+    >
+      <div>
+        <h2 class="text-2xl font-bold">Projects</h2>
+      </div>
+      <div class="grid grid-cols-3 gap-4 w-full mt-10">
+        <div
+          id="project-items"
+          class="w-full flex flex-col gap-8 shadow-md hover:shadow-xl border border-gray-200 pt-2 px-2 rounded-xl items-center pb-3 projectItem"
+        >
+          <div class="rounded-xl overflow-hidden">
+            <img src="./Web_Development_2.jpg" alt="" />
+          </div>
+          <div class="flex flex-col gap-3">
+            <h3 class="font-semibold text-md">Personal Portfolio</h3>
+            <p class="text-gray-500">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Maiores,
+              aspernatur! Hic repudiandae molestias corrupti, recusandae tempora
+              deserunt aliquid eligendi vitae?
+            </p>
+          </div>
+        </div>
+        <div
+          id="project-items"
+          class="w-full flex flex-col gap-8 shadow-md hover:shadow-xl border border-gray-200 pt-2 px-2 rounded-xl items-center pb-3 projectItem"
+        >
+          <div class="rounded-xl overflow-hidden">
+            <img src="./Web_Development_2.jpg" alt="" />
+          </div>
+          <div class="flex flex-col gap-3">
+            <h3 class="font-semibold text-md">Personal Portfolio</h3>
+            <p class="text-gray-500">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Maiores,
+              aspernatur! Hic repudiandae molestias corrupti, recusandae tempora
+              deserunt aliquid eligendi vitae?
+            </p>
+          </div>
+        </div>
+        <div
+          id="project-items"
+          class="w-full flex flex-col gap-8 shadow-md hover:shadow-xl border border-gray-200 pt-2 px-2 rounded-xl items-center pb-3 projectItem"
+        >
+          <div class="rounded-xl overflow-hidden">
+            <img src="./Web_Development_2.jpg" alt="" />
+          </div>
+          <div class="flex flex-col gap-3">
+            <h3 class="font-semibold text-md">Personal Portfolio</h3>
+            <p class="text-gray-500">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Maiores,
+              aspernatur! Hic repudiandae molestias corrupti, recusandae tempora
+              deserunt aliquid eligendi vitae?
+            </p>
+          </div>
+        </div>
+        <div
+          id="project-items"
+          class="w-full flex flex-col gap-8 shadow-md hover:shadow-xl border border-gray-200 pt-2 px-2 rounded-xl items-center pb-3 projectItem"
+        >
+          <div class="rounded-xl overflow-hidden">
+            <img src="./Web_Development_2.jpg" alt="" />
+          </div>
+          <div class="flex flex-col gap-3">
+            <h3 class="font-semibold text-md">Personal Portfolio</h3>
+            <p class="text-gray-500">
+              Lorem ipsum dolor sit amet, consectetur adipisicing elit. Maiores,
+              aspernatur! Hic repudiandae molestias corrupti, recusandae tempora
+              deserunt aliquid eligendi vitae?
+            </p>
+          </div>
+        </div>
+      </div>
+    </section>
+    <!-- Footer section -->
+    <footer
+      class="relative flex justify-between items-center py-2 px-10 bg-purple-900 text-gray-100"
+    >
+      <div class="flex items-center text-1xl p-1 gap-3">
+        <div class="flex items-center gap-1">
+          <span class="font-bold">Copyright</span>
+          <svg
+            xmlns="http://www.w3.org/2000/svg"
+            width="24"
+            height="24"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="2"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+            class="lucide lucide-copyright-icon lucide-copyright"
+          >
+            <circle cx="12" cy="12" r="10" />
+            <path d="M14.83 14.83a4 4 0 1 1 0-5.66" />
+          </svg>
+        </div>
+        <span class="font-bold">2025</span>
+      </div>
+      <h1 class="font-bold text-3xl p-3">DF</h1>
+    </footer>
+    <script type="text/javascript" src="./index.js"></script>
+  </body>
+</html>
